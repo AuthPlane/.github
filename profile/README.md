@@ -49,7 +49,7 @@ A consistent baseline across Go, TypeScript, Python, Java, and C# — so your MC
 
 Authplane implements the [MCP Authorization](https://modelcontextprotocol.io) specification (**2026-07-28**) — Client ID Metadata Documents on by default, RFC 9207 `iss` on every authorization response, Protected Resource Metadata served by the AS, and the stable Enterprise-Managed Authorization discovery — plus the OAuth 2.1 ecosystem behind it. Full inventory:
 
-OAuth 2.1 · [PKCE](https://www.rfc-editor.org/rfc/rfc7636) (RFC 7636) · [DPoP](https://www.rfc-editor.org/rfc/rfc9449) (RFC 9449) · [Resource Indicators](https://www.rfc-editor.org/rfc/rfc8707) (RFC 8707) · [Protected Resource Metadata](https://www.rfc-editor.org/rfc/rfc9728) (RFC 9728) · [Issuer Identification](https://www.rfc-editor.org/rfc/rfc9207) (RFC 9207) · [Dynamic Client Registration](https://www.rfc-editor.org/rfc/rfc7591) (RFC 7591) · CIMD · [AS Metadata](https://www.rfc-editor.org/rfc/rfc8414) (RFC 8414) + OIDC Discovery · [Token Exchange](https://www.rfc-editor.org/rfc/rfc8693) (RFC 8693) · [JWT Bearer](https://www.rfc-editor.org/rfc/rfc7523) (RFC 7523) · [JWT Access Tokens](https://www.rfc-editor.org/rfc/rfc9068) (RFC 9068) · [Introspection](https://www.rfc-editor.org/rfc/rfc7662) (RFC 7662) · [Revocation](https://www.rfc-editor.org/rfc/rfc7009) (RFC 7009)
+OAuth 2.1 · [PKCE](https://www.rfc-editor.org/rfc/rfc7636) (RFC 7636) · [DPoP](https://www.rfc-editor.org/rfc/rfc9449) (RFC 9449) · [Resource Indicators](https://www.rfc-editor.org/rfc/rfc8707) (RFC 8707) · [Protected Resource Metadata](https://www.rfc-editor.org/rfc/rfc9728) (RFC 9728) · [Issuer Identification](https://www.rfc-editor.org/rfc/rfc9207) (RFC 9207) · [Dynamic Client Registration](https://www.rfc-editor.org/rfc/rfc7591) (RFC 7591) · CIMD · [AS Metadata](https://www.rfc-editor.org/rfc/rfc8414) (RFC 8414) + OIDC Discovery · [Token Exchange](https://www.rfc-editor.org/rfc/rfc8693) (RFC 8693) · [JWT Bearer](https://www.rfc-editor.org/rfc/rfc7523) (RFC 7523) · [JWT Access Tokens](https://www.rfc-editor.org/rfc/rfc9068) (RFC 9068) · [Introspection](https://www.rfc-editor.org/rfc/rfc7662) (RFC 7662) · [Revocation](https://www.rfc-editor.org/rfc/rfc7009) (RFC 7009) · [OIDC / OAuth 2.0 upstream login](https://github.com/AuthPlane/authserver/blob/main/docs/guides/federation/oauth2.md) (GitHub, Facebook, Okta) · [Cross App Access](https://github.com/AuthPlane/authserver/blob/main/docs/guides/federation/xaa-with-okta.md) (ID-JAG)
 
 The [conformance catalog](https://github.com/AuthPlane/conformance) is the source of truth.
 
@@ -68,6 +68,8 @@ docker run -p 9000:9000 -p 9001:9001 \
 ```
 
 Open <http://localhost:9001/admin/ui/> and paste the printed API key. Then secure your MCP server with the [**Python MCP adapter**](https://github.com/AuthPlane/python-sdk/blob/main/authplane-mcp/README.md) — the Go, TypeScript, Java, and C# adapters follow the same pattern. Verified end to end with Claude Desktop, Claude Code, and MCP Inspector on `v0.2.0`: the [client compatibility matrix](https://github.com/AuthPlane/authserver/blob/main/docs/reference/mcp-client-compatibility.md) records what each one sent.
+
+For production, run it from the [Helm chart](https://github.com/AuthPlane/authserver/blob/main/docs/guides/deploy/helm.md) (`oci://ghcr.io/authplane/charts/authplane`, 0.4.5), with [Docker Compose](https://github.com/AuthPlane/authserver/blob/main/docs/guides/deploy/docker-compose.md), or as a [systemd service](https://github.com/AuthPlane/authserver/blob/main/docs/guides/deploy/systemd.md).
 
 ## Get involved
 
