@@ -24,8 +24,8 @@ Building an MCP server is a one-afternoon job. Securing it isn't — and **Authp
 
 | Repo | What it is | Language | Status | License |
 |---|---|---|---|---|
-| **[authserver](https://github.com/AuthPlane/authserver)** | Self-hosted OAuth 2.1 + MCP Authorization server. One Go binary, embedded Admin UI, PostgreSQL + Vault-backed signing for production. | Go | `v0.2.3` — MCP Authorization 2026-07-28 | **AGPL-3.0** |
-| **[go-sdk](https://github.com/AuthPlane/go-sdk)** | Resource-server SDK and OAuth client for Go. Adapters for the official MCP Go SDK, [`mark3labs/mcp-go`](https://github.com/mark3labs/mcp-go), and `net/http`. | Go | `v0.4.0` | Apache-2.0 |
+| **[authserver](https://github.com/AuthPlane/authserver)** | Self-hosted OAuth 2.1 + MCP Authorization server. One Go binary, embedded Admin UI, PostgreSQL + Vault-backed signing for production. Sign in through any OIDC or plain OAuth 2.0 provider (GitHub, Facebook), and Okta Cross App Access. | Go | `v0.2.5` — MCP Authorization 2026-07-28 | **AGPL-3.0** |
+| **[go-sdk](https://github.com/AuthPlane/go-sdk)** | Resource-server SDK and OAuth client for Go. Adapters for the official MCP Go SDK, [`mark3labs/mcp-go`](https://github.com/mark3labs/mcp-go), and `net/http`. | Go | `v0.5.0` | Apache-2.0 |
 | **[ts-sdk](https://github.com/AuthPlane/ts-sdk)** | Resource-server SDK and OAuth client for TypeScript. Adapters for the official MCP TS SDK, FastMCP, Hono, and NestJS. | TypeScript | `v0.5.0` | Apache-2.0 |
 | **[python-sdk](https://github.com/AuthPlane/python-sdk)** | Resource-server SDK and OAuth client for Python. Adapters for the official MCP Python SDK and FastMCP. | Python | `v0.5.0` | Apache-2.0 |
 | **[java-sdk](https://github.com/AuthPlane/java-sdk)** | Resource-server SDK and OAuth client for Java. Adapters for the official MCP Java SDK and Spring Boot / Spring Security. On Maven Central as `ai.authplane.sdk`. | Java | `v0.3.0` | Apache-2.0 |
